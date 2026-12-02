@@ -36,14 +36,14 @@
 <td width="50%" valign="top">
 <h3>🏁 BoatRacing</h3>
 <p>Plugin de carreras de botes sobre hielo estilo F1 para Paper, con equipos, circuitos, checkpoints y AutoTrace.</p>
-<p><a href="https://www.rawcommunity.es/docs/boatracing">Documentación</a></p>
+<p><a href="https://github.com/RawCommunity/BoatRacing">GitHub</a> · <a href="https://www.rawcommunity.es/docs/boatracing">Documentación</a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <h3>🧰 Hydrodactyl Installer</h3>
 <p>Instalador y actualizador todo en uno para Hydrodactyl y Pterodactyl: Docker o nativo, Wings/Elytra, SSL y desinstalación.</p>
-<p><a href="https://www.rawcommunity.es/docs/hydrodactyl-installer">Documentación</a></p>
+<p><a href="https://github.com/RawCommunity/hydrodactyl-installer">GitHub</a> · <a href="https://www.rawcommunity.es/docs/hydrodactyl-installer">Documentación</a></p>
 </td>
 <td width="50%" valign="top">
 <h3>🖥️ VPS</h3>
@@ -104,8 +104,8 @@ Creemos en el software que se puede inspeccionar, auditar y mejorar.
 
 **Proyectos propios:**
 
-- **[BoatRacing](https://www.rawcommunity.es/docs/boatracing)** — plugin de carreras para Minecraft.
-- **[Hydrodactyl Installer](https://www.rawcommunity.es/docs/hydrodactyl-installer)** — instalación y mantenimiento del panel.
+- **[BoatRacing](https://github.com/RawCommunity/BoatRacing)** — plugin de carreras para Minecraft.
+- **[Hydrodactyl Installer](https://github.com/RawCommunity/hydrodactyl-installer)** — instalación y mantenimiento del panel.
 
 **Proyectos que usamos y apoyamos:**
 
