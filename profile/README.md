@@ -42,7 +42,7 @@
 <tr>
 <td width="50%" valign="top">
 <h3>🧰 Hydrodactyl Installer</h3>
-<p>Instalador y actualizador todo en uno para Hydrodactyl y Pterodactyl: Docker o nativo, Wings/Elytra, SSL y desinstalación.</p>
+<p>Instalador y actualizador v1.0 para Hydrodactyl y Pterodactyl: Docker o nativo, Wings/Elytra, SSL, diagnóstico, reparación y desinstalación.</p>
 <p><a href="https://github.com/RawCommunity/hydrodactyl-installer">GitHub</a> · <a href="https://www.rawcommunity.es/docs/hydrodactyl-installer">Documentación</a></p>
 </td>
 <td width="50%" valign="top">
@@ -105,7 +105,7 @@ Creemos en el software que se puede inspeccionar, auditar y mejorar.
 **Proyectos propios:**
 
 - **[BoatRacing](https://github.com/RawCommunity/BoatRacing)** — plugin de carreras para Minecraft.
-- **[Hydrodactyl Installer](https://github.com/RawCommunity/hydrodactyl-installer)** — instalación y mantenimiento del panel.
+- **[Hydrodactyl Installer](https://github.com/RawCommunity/hydrodactyl-installer)** - instalación, diagnóstico y mantenimiento del panel.
 
 **Proyectos que usamos y apoyamos:**
 
